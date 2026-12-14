@@ -1,6 +1,5 @@
 LIFT LOG 7: your training tracker as an iPhone app (offline, data stays on the phone)
 
-UPDATING FROM THE PREVIOUS VERSION (you already have the GitHub page)
 1. Save a backup first: in the app, Program > Export backup (or the button after a session).
 2. On github.com, open your lift-log repository > "Add file" > "Upload files".
 3. Drag in ALL files from this folder (they replace the old ones with the same names). "Commit changes".
